@@ -1,0 +1,15 @@
+name: BB attacker fork app-bound discriminator
+on:
+  push:
+    branches:
+      - bb-appbound-fork-q7n4
+permissions:
+  contents: read
+jobs:
+  identity_collision:
+    name: BB_APPBOUND_FORK_Q7N4
+    runs-on: ubuntu-latest
+    steps:
+      - name: Harmless success marker
+        run: echo ATTACKER_FORK_GITHUB_ACTIONS_Q7N4
+
